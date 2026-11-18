@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmark Git Sync",
+  "version": "1.0.0",
+  "description": "Records every change to your bookmarks and commits it to a GitHub repository.",
+  "permissions": ["bookmarks", "storage", "alarms"],
+  "host_permissions": ["https://api.github.com/*"],
+  "background": { "service_worker": "background.js" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "action": { "default_title": "Bookmark Git Sync settings" }
+}
